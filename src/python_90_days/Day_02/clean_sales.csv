@@ -1,0 +1,35 @@
+order_id,customer_name,email,age,city,order_date,delivery_date,product_category,quantity,unit_price,paid,rating,has_issue
+1001,Ram Sharma,ram.sharma@gmail.com,28.0,Perth,2026-11-15,2026-11-18,Electronics,2,1299.0,True,5.0,False
+1002,Sita Kc,sita.kc@gmail.com,34.5,Perth,2026-11-16,2026-11-20,Electronics,1,899.0,True,4.0,False
+1003,John Smith,john.smith@outlook.com,35.0,Perth,2026-11-17,2026-11-19,Home & Garden,3,45.5,False,3.0,False
+1004,Anita Rai,anita.rai@yahoo.com,34.5,Fremantle,2026-11-18,,Clothing,4,29.99,True,4.0,False
+1006,Priya Nair,priya.nair@gmail.com,33.0,Joondalup,2026-11-20,,Electronics,1,2450.0,True,5.0,False
+1007,Mohammed Ali,mohammed.ali@hotmail.com,29.0,Mandurah,2026-11-21,2026-11-25,Furniture,1,1150.0,True,4.0,False
+1008,Sarah O'Brien,sarah.obrien@gmail,52.0,Perth,2026-11-22,2026-11-24,Books,5,19.95,True,5.0,True
+1009,Li Wei,li.wei@gmail.com,34.5,Perth,2026-11-23,2026-11-26,Books,2,24.5,True,4.0,False
+1010,Kiran Gurung,kiran.gurung@gmail.com,34.5,Perth,2026-11-24,2026-11-27,Home & Garden,,35.0,True,3.0,False
+1011,Tom Baker,tom.baker@gmail.com,38.0,Perth,2026-11-25,2026-11-22,Furniture,1,780.0,True,4.0,True
+1012,Emma Wilson,emma.wilson@gmail.com,31.0,Perth,2026-11-26,2026-11-29,Clothing,3,,True,5.0,False
+1013,Raj Patel,raj.patel@gmail.com,45.0,Joondalup,2026-11-27,2026-12-01,Electronics,1,,True,5.0,False
+1014,Nina Rossi,nina.rossi@gmail.com,27.0,Perth,2026-11-28,,Books,1,15.0,False,,True
+1015,David Lee,david.lee@gmail.com,36.0,Fremantle,,2026-03-05,Furniture,1,620.0,True,,False
+1016,Aisha Khan,aisha.khan@gmail.com,30.0,Perth,2026-11-01,2026-11-04,Electronics,2,349.0,True,4.0,False
+1017,Hari Prasad,hari.prasad@gmail.com,34.5,Mandurah,2026-11-02,2026-11-06,Clothing,2,39.9,False,,False
+1018,Unknown,sunita.devi@gmail.com,39.0,Perth,2026-11-03,2026-11-07,Books,3,22.0,True,4.0,False
+1019,Chris Taylor,chris.taylor@gmail.com,44.0,Perth,2026-11-04,2026-11-08,Home & Garden,1,,True,3.0,False
+1020,Maya Singh,maya.singh@gmail.com,26.0,Joondalup,2026-11-05,2026-11-09,Electronics,1,1899.0,True,5.0,False
+1021,Oliver Brown,oliver.brown@gmail.com,34.0,Perth,2026-11-06,2026-11-10,Electronics,2,499.0,True,4.0,False
+1022,Sophie Martin,sophie.martin@gmail.com,29.0,Fremantle,2026-11-07,2026-11-11,Clothing,2,55.0,True,4.0,False
+1005,Binod Thapa,binod.thapa@gmail.com,41.0,Fremantle,2026-11-19,2026-11-24,Clothing,3,59.9,True,4.0,False
+1023,Ben Carter,ben.carter@gmail.com,48.0,Perth,2026-11-08,2026-11-12,Furniture,1,1020.0,True,,False
+1024,Jasmine Tan,jasmine.tan@gmail.com,32.0,Perth,2026-11-09,2026-11-13,Books,4,18.5,False,3.0,False
+1025,Luke Evans,luke.evans@gmail.com,40.0,Perth,2026-11-10,2026-11-14,Home & Garden,2,42.0,True,4.0,False
+1026,Grace Kim,grace.kim@gmail.com,28.0,Mandurah,2026-11-11,2026-11-15,Clothing,1,64.0,True,5.0,False
+1027,Sam Wright,sam.wright@gmail.com,34.5,Perth,2026-11-12,2026-11-16,Electronics,1,799.0,True,4.0,False
+1028,Ram Sharma,ram.sharma@gmail.com,28.0,Perth,2026-11-29,,Books,2,20.0,False,,True
+1029,Isabella Rossi,isabella.rossi@gmail.com,37.0,Perth,2026-11-13,2026-11-17,Furniture,1,540.0,True,4.0,False
+1030,Noah Walker,noah.walker@gmail.com,43.0,Joondalup,2026-11-14,2026-11-18,Electronics,2,279.0,True,5.0,False
+1031,Ava Johnson,ava.johnson@gmail.com,25.0,Fremantle,2026-11-15,2026-11-19,Clothing,3,47.5,True,4.0,False
+1032,Liam Davies,liam.davies@gmail.com,50.0,Perth,2026-11-16,2026-11-20,Books,2,21.0,False,3.0,False
+1033,Zoe Adams,zoe.adams@gmail.com,33.0,Mandurah,2026-11-17,2026-11-21,Home & Garden,1,68.0,True,4.0,False
+1034,Ethan Hall,ethan.hall@gmail.com,46.0,Perth,2026-11-18,2026-11-22,Electronics,1,1150.0,True,5.0,False
